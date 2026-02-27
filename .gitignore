@@ -1,0 +1,8 @@
+venv/
+*.spec
+__pycache__/
+*.pyc
+*.png
+Analysis.py
+DieTrackerv1.1.py
+DieTraclerV1.0.py
